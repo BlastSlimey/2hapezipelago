@@ -21,7 +21,8 @@ namespace _2hapezipelago
         {
             SlotData = slotData;
             JObject options = (JObject)slotData["options"];
-            JObject? locAdjust = (JObject?)options["location_adjustments"];
+            JObject? milAdjust = (JObject?)options["milestone_adjustments"];
+            JObject? opeAdjust = (JObject?)options["operator_levels_adjustments"];
             
             if ((string?)options["goal"] == "milestones")
             {
@@ -36,8 +37,8 @@ namespace _2hapezipelago
                 throw new Exception("Bad goal in slot data: " + (string?)options["goal"]);
             }
 
-            MilestoneGoalNumber = (int?)locAdjust?["Milestones"] ?? 3;
-            OperatorGoalLevel = (int?)locAdjust?["Operator lines"] ?? 0;
+            MilestoneGoalNumber = (int?)milAdjust?["Milestones"] ?? 3;
+            OperatorGoalLevel = (int?)opeAdjust?["Operator level checks"] ?? 0;
         }
     }
 }

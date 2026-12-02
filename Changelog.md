@@ -1,6 +1,18 @@
 # Changelog
 
-## 1.1.0
+## 1.1.2
+
+- Updated item and location names to match the official 1.2.0 names
+- Fixed `Fluid Miner + Extension` not being unlocked upon receiving
+- Fixed UI-related crashes during item receiving
+- Fixed crashes after reconnecting if new items were received while offline
+- Split the `connect` command into a variant with a password (`connectpassword`) and without a password (`connect`)
+- Tweaked `connect` command processing to allow more special characters
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 1.1.0 of the apworld and 1.1.1 of the mod
+
+## 1.1.1
 
 - Updated item and location names to match the official 1.2.0 names
 - Fixed `Fluid Miner + Extension` not being unlocked upon receiving
