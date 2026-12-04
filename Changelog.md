@@ -1,12 +1,20 @@
 # Changelog
 
+## 1.1.4
+
+- Fixed the `2hapezipelago.connectpassword` command printing the help text instead of connecting
+- Fixed the `2hapezipelago.help` text being oudated
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 1.1.0
+
 ## 1.1.2
 
 - Fixed goals being sent too early because of outdated option names
 - Fixed the Operator levels goal triggering at the amount of operator lines
 
 ### Is this version compatible with older multiworld slots and save files?
-Yes, back to 1.1.0 of the apworld and 1.1.1 of the mod
+Yes, back to 1.1.0
 
 ## 1.1.1
 

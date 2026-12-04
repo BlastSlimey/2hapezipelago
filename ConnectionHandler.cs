@@ -59,15 +59,10 @@ namespace _2hapezipelago
 
         private bool CommandConnect(DebugConsole.CommandContext ctx, string password)
         {
-            if (ctx.Options.Length != 1)
-            {
-                CommandHelp(ctx);
-                return false;
-            }
             var input = ctx.GetString(0);
             var player = input[..input.LastIndexOf('@')];
             var addressPort = input[(input.LastIndexOf('@') + 1)..];
-            this.Connect(player, addressPort, password, ctx);
+            Connect(player, addressPort, password, ctx);
             return true;
         }
 
@@ -75,7 +70,7 @@ namespace _2hapezipelago
         {
             ctx.Output(
                 "If you connect this savegame for the first time, type '2hapezipelago.connect player@address:port'" +
-                "\nor '2hapezipelago.connect player:password@address:port' if your multiworld has a password. " +
+                "\nor '2hapezipelago.connectpassword player@address:port password' if your multiworld has a password. " +
                 "\nYour connection details will then be saved to the savegame, so that you can use " +
                 "\n'2hapezipelago.reconnect' every time after the first time. To disconnect, just return to the main menu.");
         }
