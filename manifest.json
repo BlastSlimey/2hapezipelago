@@ -7,7 +7,7 @@
 	"SaveGameCompabilityRange": "*",
 	"GameVersionSupportRange": ">=1.2.0",
 	"Assemblies": [
-		"Archipelago.Multiclient.Net.dll",
+		"Archipelago.MultiClient.Net.dll",
 		"2hapezipelago.dll"
 	],
 	"Dependencies": [

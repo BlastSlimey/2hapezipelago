@@ -83,8 +83,8 @@
 			<HintPath>$(SPZ2_PATH)\Newtonsoft.Json.dll</HintPath>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="Archipelago.Multiclient.Net">
-			<HintPath>lib\ArchipelagoMulticlientNet\Archipelago.Multiclient.Net.dll</HintPath>
+		<Reference Include="Archipelago.MultiClient.Net">
+			<HintPath>lib\ArchipelagoMulticlientNet\Archipelago.MultiClient.Net.dll</HintPath>
 			<Private>true</Private>
 		</Reference>
 	</ItemGroup>
