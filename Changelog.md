@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.5
+
+- Fixed the Archipelago.MultiClient.Net assembly file name casing on Linux (@MineKing9534)
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 1.1.0
+
 ## 1.1.4
 
 - Fixed the `2hapezipelago.connectpassword` command printing the help text instead of connecting
